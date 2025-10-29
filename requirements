@@ -1,0 +1,5 @@
+pip install pycryptodome
+python decrypt.py
+python3 decrypt.py
+source venv/bin/activate
+deactivate
